@@ -1,0 +1,20 @@
+
+
+div{
+    font: 40px normal;
+    border-radius: 20px;
+    background-color: darkslategray; 
+    width: 350px;
+    height: 250px;
+    text-align: center;
+    
+}
+body{
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* um embaixo do outro */
+    align-items: center;     /* centraliza horizontal */
+    height: 100vh;
+    margin: 0; /* remove espaço padrão do navegador */
+    text-align: center;
+}
